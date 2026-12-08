@@ -63,7 +63,7 @@
     "@types/react": "19.3.3",
     "@wkovacs64/oxfmt-config": "1.0.0",
     "oxfmt": "0.82.0",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "react": "19.3.1",
     "remix": "3.4.0",
